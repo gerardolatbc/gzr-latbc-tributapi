@@ -1,0 +1,95 @@
+# TributAPI
+
+<p align="center">
+  <b>Motor de cálculo fiscal y contable desarrollado con FastAPI</b>
+</p>
+
+<p align="center">
+  API para realizar cálculos de IVA, ISR, retenciones y operaciones contables básicas sin depender de servicios externos.
+</p>
+
+---
+
+## 🚀 Descripción
+
+**TributAPI** es una API REST enfocada en cálculos fiscales y contables para pequeñas empresas y profesionales.
+
+El proyecto implementa reglas de negocio para calcular impuestos, retenciones y reportes financieros básicos mediante endpoints rápidos y escalables.
+
+Actualmente funciona como un motor de cálculo sin persistencia de datos, procesando la información recibida y devolviendo resultados en formato JSON.
+
+---
+
+## ✨ Características
+
+### 📌 Impuestos
+
+- Cálculo de IVA trasladado
+- Cálculo de IVA acreditable
+- Determinación de IVA por pagar
+- Cálculo de ISR estimado
+- Cálculo de retenciones ISR
+- Cálculo de retenciones IVA
+
+### 📌 Facturación
+
+- Cálculo de subtotal
+- Desglose de impuestos
+- Cálculo de total a pagar
+- Aplicación de retenciones
+
+### 📌 Contabilidad básica
+
+- Cálculo de utilidad
+- Resumen financiero
+- Análisis de ingresos y gastos
+- Simulación de escenarios fiscales
+
+### 📌 Validaciones
+
+- Validación de montos
+- Validación de tasas
+- Validación de datos de entrada
+
+---
+
+# 🛠️ Tecnologías utilizadas
+
+| Tecnología | Uso |
+|---|---|
+| Python 3.11 | Lenguaje principal |
+| FastAPI | Framework para API REST |
+| Uvicorn | Servidor ASGI |
+| Poetry | Gestión de dependencias |
+| Pydantic | Validación de modelos |
+
+---
+
+# 📂 Arquitectura del proyecto
+
+
+# 💻 Instalación en entorno local
+
+Sigue estos pasos para ejecutar **TributAPI** en tu máquina local.
+
+---
+
+## 1. Requisitos previos
+
+Antes de comenzar asegúrate de tener instalado:
+
+- Python 3.11+
+- Poetry
+- Git
+
+Verificar instalaciones:
+
+```bash
+python --version
+pip install pipenv
+pipenv shell --anyway
+pip install poetry
+poetry --version
+poetry install
+poetry run uvicorn app.main:app --reload
+```

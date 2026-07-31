@@ -1,0 +1,17 @@
+[project]
+name = "gzr-latbc-tributapi"
+version = "0.1.0"
+description = "API para realizar cálculos de IVA, ISR, retenciones y operaciones contables básicas sin depender de servicios externos."
+authors = [
+    {name = "instancia-reviwer",email = "instancia-reviwer@latbc.com.mx"}
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi (>=0.141.1,<0.142.0)",
+    "uvicorn (>=0.52.0,<0.53.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
